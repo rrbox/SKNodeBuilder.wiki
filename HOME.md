@@ -6,6 +6,11 @@ SKSpriteNode|Yes
 SKLabelNode|Yes
 SKShapeNode|No
 SKEmitterNode|No
-SKCameraNode|No
+SKFieldNode|No
+SKTileMapNode|No
+SKVideoNode|No
+SK3DNode|No
+SKEffectNode|No
+SKTransformNode|No
 
 - 未対応の Node は全て SKNode として扱われます.
