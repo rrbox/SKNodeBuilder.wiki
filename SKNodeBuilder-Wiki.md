@@ -2,7 +2,7 @@
 
 各種 SKNode に対する対応状況
 
-Node|Availability
+Node Type|Availability
 |---|---|
 SKSpriteNode|Yes
 SKLabelNode|Yes
