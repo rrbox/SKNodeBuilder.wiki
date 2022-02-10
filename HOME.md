@@ -1,6 +1,4 @@
-# Welcome to the SKNodeBuilder wiki!
-
-各種 SKNode に対する対応状況
+# 各種 SKNode に対する対応状況
 
 Node Type|Availability
 |---|---|
