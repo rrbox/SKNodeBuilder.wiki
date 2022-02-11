@@ -5,6 +5,7 @@ Node Type|Availability
 SKSpriteNode|Yes
 SKLabelNode|Yes
 SKShapeNode|No
+SKAudioNode|No
 SKEmitterNode|No
 SKFieldNode|No
 SKTileMapNode|No
