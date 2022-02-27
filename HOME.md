@@ -2,16 +2,16 @@
 
 Node Type|Availability
 |---|---|
-SKSpriteNode|Yes
-SKLabelNode|Yes
-SKShapeNode|No
-SKAudioNode|No
-SKEmitterNode|No
-SKFieldNode|No
-SKTileMapNode|No
-SKVideoNode|No
-SK3DNode|No
-SKEffectNode|No
-SKTransformNode|No
+SKSpriteNode|:white_check_mark:
+SKLabelNode|:white_check_mark:
+SKShapeNode|:x:
+SKAudioNode|:x:
+SKEmitterNode|:x:
+SKFieldNode|:x:
+SKTileMapNode|:x:
+SKVideoNode|:x:
+SK3DNode|:x:
+SKEffectNode|:x:
+SKTransformNode|:x:
 
 - 未対応の Node は全て SKNode として扱われます.
