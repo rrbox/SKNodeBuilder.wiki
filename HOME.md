@@ -2,6 +2,7 @@
 
 Node Type|Availability
 |---|---|
+SKNode|:white_check_mark:
 SKSpriteNode|:white_check_mark:
 SKLabelNode|:white_check_mark:
 SKShapeNode|:x:
