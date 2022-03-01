@@ -1,7 +1,7 @@
 # 各種 SKNode に対する対応状況 - v3.1.3
 
 Node Type|Availability
-|---|---|
+|---|:---:|
 SKNode|:white_check_mark:
 SKSpriteNode|:white_check_mark:
 SKLabelNode|:white_check_mark:
