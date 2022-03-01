@@ -2,9 +2,9 @@
 
 Node Type|Availability
 |---|:---:|
-SKNode|:white_check_mark:
-SKSpriteNode|:white_check_mark:
-SKLabelNode|:white_check_mark:
+SKNode|:heavy_check_mark:
+SKSpriteNode|:heavy_check_mark:
+SKLabelNode|:heavy_check_mark:
 SKShapeNode|:x:
 SKAudioNode|:x:
 SKEmitterNode|:x:
