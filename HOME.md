@@ -1,6 +1,6 @@
 ![SKNodeBuilder-logo 001](https://user-images.githubusercontent.com/87851278/165222503-1eb01554-9361-4033-a7ab-1f5bce79584f.jpeg)
 
-## これはなに?
+## 概要
 
 2Dゲーム制作フレームワーク SpriteKit の SKNode を Builder パターンで設計できるようにするライブラリです。
 
@@ -48,3 +48,4 @@ func anyMethod() {
 - SKNode
 - SKSpriteNode
 - SKLabelNode
+- SKShapeNode new!
