@@ -48,4 +48,4 @@ func anyMethod() {
 - SKNode
 - SKSpriteNode
 - SKLabelNode
-- SKShapeNode ( new! )
+- SKShapeNode
