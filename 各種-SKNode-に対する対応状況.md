@@ -5,7 +5,7 @@ Node Type|Availability
 SKNode|:heavy_check_mark:
 SKSpriteNode|:heavy_check_mark:
 SKLabelNode|:heavy_check_mark:
-SKShapeNode|:x:
+SKShapeNode|:heavy_check_mark:
 SKAudioNode|:x:
 SKEmitterNode|:x:
 SKFieldNode|:x:
