@@ -35,7 +35,7 @@ Builder<SKNode>()
 ``` Swift
 @NodeBuilder var node = SKNode()
 func anyMethod() {
-    // プロパティに $ をつけることで Builer ラッパのインスタンスにアクセスできます
+    // プロパティに $ をつけることで変数 node をビルダーパターンで編集できます.
     self.$node
         .add(child: SKSpriteNode(color: .white, size: CGSize(width: 32, height: 32)))
         .add(child: SKLabelNode(text: "Rect"), build: { builder in
