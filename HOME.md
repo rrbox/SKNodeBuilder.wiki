@@ -17,7 +17,7 @@ Builder<SKNode>()
         child: rect,
         build: { builder in
             builder
-                .position(CGPoint(x: 0, y: 32)) // 子ノードの座標を設定
+                .position(CGPoint(x: 0, y: 32)) // rect の座標が変更されます
         }
     )
     .add(// 子ノードを追加
