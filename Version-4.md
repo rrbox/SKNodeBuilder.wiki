@@ -47,3 +47,7 @@ struct YourMod: Modifier {
 let builder = Builder<SKLabelNode>()
     .modifier(YourMod())
 ```
+
+## Processor
+
+定義済みのノードを編集する意図でビルダーを使えるようになりました.
