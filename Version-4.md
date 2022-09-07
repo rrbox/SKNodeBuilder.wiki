@@ -2,7 +2,7 @@
 
 モディファイアを追加すると, ビルダーの型が変化します.
 
-<img width="750" alt="スクリーンショット 2022-09-07 10 41 04" src="https://user-images.githubusercontent.com/87851278/188771407-711677e6-8fd5-413b-9da9-8dbfeaaf5b87.png">
+<img width="716" alt="スクリーンショット 2022-09-07 11 01 04" src="https://user-images.githubusercontent.com/87851278/188772178-406ea243-7684-44d9-ab34-524b5ce7c85b.png">
 
 ## Custom modifier
 
