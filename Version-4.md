@@ -6,6 +6,8 @@
 
 <img width="716" alt="linked-modifier-sample-code" src="https://user-images.githubusercontent.com/87851278/188772178-406ea243-7684-44d9-ab34-524b5ce7c85b.png">
 
+### 何が良くなった?
+
 Version 3 との大きな違いは, ビルダーがノードのインスタンスを保持しないことです. Version 4 では, 上の写真でコメントアウトされている, `node()` メソッドを実行して初めてノードのインスタンスが作られます. ビルダーがノードを保持しないことで得られるメリットは以下の通りです.
 
 - ビルダーオブジェクトが value semantics を持つことができる(ただし, modifier の実装による).
