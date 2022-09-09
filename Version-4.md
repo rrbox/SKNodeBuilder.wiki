@@ -8,7 +8,9 @@ Modifier changes the type of the builder.
 
 <img width="716" alt="linked-modifier-sample-code" src="https://user-images.githubusercontent.com/87851278/188772178-406ea243-7684-44d9-ab34-524b5ce7c85b.png">
 
-### What's new? 何が良くなった?
+### What's new?
+
+ 何が良くなった?
 
 Version 3 との大きな違いは, ビルダーがノードのインスタンスを保持しないことです. Version 4 では, 上の写真でコメントアウトされている, `node()` メソッドを実行して, 初めてノードのインスタンスが作られます. ビルダーがノードを保持しないことで得られるメリットは以下の通りです.
 
@@ -16,7 +18,9 @@ Version 3 との大きな違いは, ビルダーがノードのインスタン�
 - ビルダーオブジェクトが参照を持たないため, メモリーリークをすることがなくなる(ただし, modifier の実装による).
 - ビルダーオブジェクトのデータサイズが必要最低限で済む.
 
-### What is a modifier that destroys the value semantics of a builder? ビルダーの value semantics を破壊する modifier とは?
+### What is a modifier that destroys the value semantics of a builder?
+
+ ビルダーの value semantics を破壊する modifier とは?
 
 "modifier の実装による" の意味を説明します. 例えば, あなたがカスタムモディファイアとして以下のような参照を持つモディファイアを作ったとします.
 
