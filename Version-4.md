@@ -68,3 +68,4 @@ let builder = Builder<SKLabelNode>()
 
 ![今後の予定 002](https://user-images.githubusercontent.com/87851278/189312447-bb646e1d-5b3f-49f1-9c93-70ed22cc1e5f.png)
 
+さらに追記します. ModLinkProtocol は ProcessorProtocol にした方が分かりやすそうです.
