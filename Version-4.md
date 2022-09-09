@@ -16,7 +16,7 @@ Version 3 との大きな違いは, ビルダーがノードのインスタン�
 - ビルダーオブジェクトが参照を持たないため, メモリーリークをすることがなくなる(ただし, modifier の実装による).
 - ビルダーオブジェクトのデータサイズが必要最低限で済む.
 
-### ビルダーの value semantics を破壊する modifier とは?
+### What is a modifier that destroys the value semantics of a builder? ビルダーの value semantics を破壊する modifier とは?
 
 "modifier の実装による" の意味を説明します. 例えば, あなたがカスタムモディファイアとして以下のような参照を持つモディファイアを作ったとします.
 
