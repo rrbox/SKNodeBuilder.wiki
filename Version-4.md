@@ -62,7 +62,7 @@ let builder = Builder<SKLabelNode>()
 
 今はビルダーでノードの初期化をしたいと考えています. しかし, 現在のビルダーの設計では初期化の処理を挟み込むのが大変です.
 
-最近いい案を思いつき, 図(下手くそ)で書いたので貼っておきます(日本語です. ネイティブじゃない方すみません).
+最近いい案を思いつき, 図(下手くそ)で書いたので貼っておきます(It is written in Japanese. Sorry for the non-natives).
 
 ![今後の予定 001](https://user-images.githubusercontent.com/87851278/189312417-7738891e-9f13-4c07-bda3-c54552930514.png)
 
