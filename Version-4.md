@@ -25,10 +25,10 @@ Version 3 との大きな違いは, ビルダーがノードのインスタン�
 "modifier の実装による" の意味を説明します. 例えば, あなたがカスタムモディファイアとして以下のような参照を持つモディファイアを作ったとします.
 
 ```swift
-struct YourMod: Modifier {
+struct YourMod<T: SKNode>: Modifier {
     var anotherNode: SKNode
 
-    func mod(node: SKNode) {
+    func mod(node: T) {
         node.addChild(self.node)
     }
 }
