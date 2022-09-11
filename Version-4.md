@@ -26,7 +26,7 @@ Version 3 との大きな違いは, ビルダーがノードのインスタン�
 
 ```swift
 struct YourMod<T: SKNode>: Modifier {
-    var anotherNode: SKNode
+    var anotherNode: SKNode // ここが参照!
 
     func mod(node: T) {
         node.addChild(self.node)
