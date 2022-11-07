@@ -97,9 +97,3 @@ Generator は Processor とともに `Builder` に装備され, これにより 
 ![今後の予定 001](https://user-images.githubusercontent.com/87851278/189312417-7738891e-9f13-4c07-bda3-c54552930514.png)
 
 Generator の生成は, `Generators.make()` メソッドで作成できます.
-
-## 今後の予定
-
-![今後の予定 002](https://user-images.githubusercontent.com/87851278/189312447-bb646e1d-5b3f-49f1-9c93-70ed22cc1e5f.png)
-
-図を書いて気づいたんですが, ModLinkProtocol は ProcessorProtocol にした方が分かりやすそうです.
