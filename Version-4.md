@@ -26,7 +26,7 @@ Version 3 との大きな違いは, ビルダーがノードのインスタン�
 
 > (ただし, modifier の実装による)
 
-いったいどんな modifier を作ったら value semantics を破壊するのでしょう? 結論から言うと, **参照型のインスタンスを使用する modifier** が value semantics を破壊します.
+いったいどんな modifier を作ったら value semantics を破壊するのでしょう? 結論から言うと, **参照型のインスタンスを使用する modifier** が, **モディファイアをセットした Builder 全体**の value semantics を破壊します.
 
 例えば, あなたがカスタムモディファイアとして以下のような参照を持つモディファイアを作ったとします.
 
