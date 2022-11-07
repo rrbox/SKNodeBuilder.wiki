@@ -61,7 +61,7 @@ let builder_1 = Builder()
 
 let node_0 = builder_0.node()
 
-let node_1 = builder_1.node() // error!
+let node_1 = builder_1.node() // error! 同一のノードを別々のノードに接続してしまった!
 ```
 
 ## Custom modifier
