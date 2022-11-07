@@ -44,6 +44,22 @@ struct YourMod<T: SKNode>: Modifier {
 
 - tips: この場合, せめて `weak var` や `unowned let` を使うといいかもしれません. 循環参照を回避できますので.
 
+
+
+```swift
+// 参照を持つモディファイアが Builder の value semantics を破壊する様子.
+let node = SKNode()
+let modifier = YourMod<SKSpriteNode>(anotherNode: node)
+
+let builder_0 = Builder()
+    .modifier(modifier)
+
+let builder_1 = Builder()
+    .modifier(modifier)
+
+node.position.x += 4
+```
+
 ## Custom modifier
 
 `Modifier` プロトコルを使用してモディファイアを作成できます.
