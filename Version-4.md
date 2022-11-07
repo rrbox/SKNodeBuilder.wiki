@@ -66,7 +66,7 @@ let builder = Builder<SKLabelNode>()
 
 Generator は Processor とともに `Builder` に装備され, これにより Builder はさまざまなイニシャライザでノードを初期化することができるようになりました.
 
-この画像は以前に[今後の予定]で掲載していた Builder の仕組みについての図です.
+この画像は以前に[今後の予定]で掲載していた Builder の仕組みについての図です. Node make と書いてあるところが, Generator によって実装されます.
 
 ![今後の予定 001](https://user-images.githubusercontent.com/87851278/189312417-7738891e-9f13-4c07-bda3-c54552930514.png)
 
