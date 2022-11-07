@@ -49,7 +49,7 @@ struct YourMod<T: SKNode>: Modifier {
 ```swift
 // 参照を持つモディファイアが Builder の value semantics を破壊する様子.
 let node = SKNode()
-let modifier = YourMod<SKSpriteNode>(anotherNode: node)
+let modifier = YourMod<SKNode>(anotherNode: node)
 
 let builder_0 = Builder()
     .modifier(modifier)
