@@ -57,7 +57,9 @@ let builder_0 = Builder()
 let builder_1 = Builder()
     .modifier(modifier)
 
-node.position.x += 4
+let node_0 = builder_0.node()
+
+let node_1 = builder_1.node() // error!
 ```
 
 ## Custom modifier
