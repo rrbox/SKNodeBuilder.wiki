@@ -42,9 +42,9 @@ struct YourMod<T: SKNode>: Modifier {
 
 このモディファイアをビルダーにセットすると, そのビルダーは value semantics が破壊され, かつ循環参照を作ることが**できる**(この時点では循環参照になりません)ようになるため, メモリリークの危険もどこかで現れるかもしれません.
 
-- tips: この場合, せめて `weak var` や `unowned let` を使うといいかもしれません. 循環参照を回避できますので.
+- tips: この場合, せめて `weak var` や `unowned let` を使うといいかもしれません. 循環参照だけでも回避できますので.
 
-
+以下は悪影響の例です.
 
 ```swift
 // 参照を持つモディファイアが Builder の value semantics を破壊する様子.
