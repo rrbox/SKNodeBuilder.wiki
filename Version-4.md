@@ -1,5 +1,14 @@
 現在開発中の最新情報です. Version 4 からは Generator, Processor という構造体が追加されます. さらに, Builder の実装が大幅に変更されます.
 
+## 新しい Builder の構造
+
+現在開発中の `Builder` の構造を図示しました.
+
+<img width="716" alt="Builder 001" src="https://user-images.githubusercontent.com/87851278/200272954-b677359a-59f5-4181-b4d3-984a9df6d766.png">
+
+- Builder は Generator と Processor を保持します.
+- Processor は入れ子構造になっており, それぞれが Modifier を保持します.
+
 ## Linked modifier
 
 モディファイアを追加すると, ビルダーの型が変化します.
