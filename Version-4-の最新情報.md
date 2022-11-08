@@ -15,7 +15,7 @@
 
 Modifier changes the type of the builder.
 
-<img width="716" alt="linked-modifier-sample-code" src="https://user-images.githubusercontent.com/87851278/188772178-406ea243-7684-44d9-ab34-524b5ce7c85b.png">
+<img width="716" alt="linked-modifier-sample-code" src="https://user-images.githubusercontent.com/87851278/200579891-ba11a51c-707f-4f6b-82b5-ae6cbad4dcab.png">
 
 ### What's new?
 
