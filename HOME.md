@@ -10,9 +10,9 @@ SwiftPM that allows you to design SKNode of 2D game production framework SpriteK
 
 ### Builder
 
-`Builder` オブジェクトをインスタンス化すると, イニシャライザに応じて内部に SKNode インスタンスが作成されます.
+`Builder` オブジェクトをインスタンス化すると, イニシャライザに応じて内部に `SKNode` インスタンスが作成されます.
 
-Instantiating a Builder object creates an internal SKNode instance according to the initializer.
+Instantiating a `Builder` object creates an internal `SKNode` instance according to the initializer.
 
 ``` Swift
 let rect = SKSpriteNode(color: .white, size: CGSize(width: 32, height: 32)
@@ -38,7 +38,7 @@ Builder<SKNode>()
 
 `Builder` の機能をアトリビュートで実装できます。
 
-Builder functions can be implemented with attributes.
+`Builder` functions can be implemented with attributes.
 
 ``` Swift
 @NodeBuilder var node = SKNode()
