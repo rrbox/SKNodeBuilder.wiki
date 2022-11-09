@@ -2,7 +2,7 @@
 
 ## 新しい Builder の構造
 
-現在開発中の `Builder` の構造を図示しました(細胞の断面のようにも見えます).
+現在開発中の `Builder` の構造を図示しました.
 
 <img width="716" alt="Builder 001" src="https://user-images.githubusercontent.com/87851278/200272954-b677359a-59f5-4181-b4d3-984a9df6d766.png">
 
@@ -15,8 +15,6 @@
 1. `Generator` が `SKNode` のインスタンスを生成します.
 2. 生成されたインスタンスは `Processor` の入れ子の最奥部まで移動します.
 3. インスタンスが `Processor` の最奥から外へ向かって移動し, その際に `Modifier` がインスタンスを編集します.
-
-- tips: `Processor` は細胞生物学のゴルジ装置に似ていますが, 製作者はそれを参考にしたわけではありません. 全くの偶然です.
 
 ## Linked modifier
 
