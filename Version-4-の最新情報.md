@@ -101,4 +101,4 @@ let builder = Builder<SKLabelNode>()
 
 Generator は Processor とともに `Builder` に装備され, これにより Builder はさまざまなイニシャライザでノードを初期化することができるようになりました.
 
-Generator の生成は, `Generators.make()` メソッドで作成できます.
+Generator の生成は, `Generators<Node>.make()` メソッドで作成できます.
