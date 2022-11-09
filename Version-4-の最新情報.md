@@ -8,6 +8,7 @@
 
 - Builder は Generator と Processor を保持します.
 - Processor は入れ子構造になっており, それぞれが Modifier を保持します.
+- 図では`Link`となっていますが, これも Processor の一種です.
 
 ## Linked modifier
 
