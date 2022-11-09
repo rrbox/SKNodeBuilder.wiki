@@ -1,4 +1,4 @@
-現在開発中の最新情報です. Version 4 からは Generator, Processor という構造体が追加されます. さらに, Builder の実装が大幅に変更されます.
+現在開発中の最新情報です. 日本語でごめんなさい(Sorry for writing all in Japanese). Version 4 からは Generator, Processor という構造体が追加されます. さらに, Builder の実装が大幅に変更されます.
 
 ## 新しい Builder の構造
 
