@@ -2,7 +2,7 @@
 
 ## 新しい Builder の構造
 
-現在開発中の `Builder` の構造を図示しました.
+現在開発中の `Builder` の構造を図示しました(細胞の断面のようにも見えます).
 
 <img width="716" alt="Builder 001" src="https://user-images.githubusercontent.com/87851278/200272954-b677359a-59f5-4181-b4d3-984a9df6d766.png">
 
