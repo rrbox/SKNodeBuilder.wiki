@@ -1,4 +1,4 @@
-現在開発中の最新情報です. 日本語でごめんなさい(Sorry for writing all in Japanese). Version 4 からは Generator, Processor という構造体が追加されます. さらに, Builder の実装が大幅に変更されます.
+ついに Version 4.0.0 リリースしました!! Wiki の更新は随時行ってまいります. また, SKNodeBuilder は Documentation catalog に簡単なガイドを載せておりますので, そちらも是非ご参考に.
 
 ## 新しい Builder の構造
 
