@@ -1,59 +1,51 @@
 ![SKNodeBuilder-logo 001](https://user-images.githubusercontent.com/87851278/165222503-1eb01554-9361-4033-a7ab-1f5bce79584f.jpeg)
 
-## Overview
+[![GitHub issues](https://img.shields.io/github/issues/rrbox/SKNodeBuilder)](https://github.com/rrbox/SKNodeBuilder/issues)
+[![GitHub license](https://img.shields.io/github/license/rrbox/SKNodeBuilder)](https://github.com/rrbox/SKNodeBuilder/blob/main/LICENSE)
 
-2Dゲーム制作フレームワーク SpriteKit の SKNode を Builder パターンで設計できるようにするライブラリです。
-
-SwiftPM that allows you to design SKNode of 2D game production framework SpriteKit with Builder pattern.
+2Dゲーム制作フレームワーク SpriteKit の SKNode を Builder パターンで設計できるようにする SwiftPM です。
 
 ## DEMO
 
 ### Builder
 
-`Builder` オブジェクトをインスタンス化すると, イニシャライザに応じて内部に `SKNode` インスタンスが作成されます.
+`Builder` オブジェクトをインスタンス化すると, イニシャライザに応じて内部に SKNode インスタンスが作成されます.
 
-Instantiating a `Builder` object creates an internal `SKNode` instance according to the initializer.
-
-``` Swift
-let rect = SKSpriteNode(color: .white, size: CGSize(width: 32, height: 32)
-Builder<SKNode>()
-    .position(CGPoint(x: 32, y: 100)) // 座標を設定
-    .add(// 子ノードを追加(既に変数に保持されている場合)
-        child: rect,
-        build: { builder in
-            builder
-                .position(CGPoint(x: 0, y: 32)) // rect の座標が変更されます
-        }
+```swift
+let node = Builder(nodeType: SKNode.self)
+    .setGenerator(Generators<SKNode>.make(fileNamed: "YourNode"))
+    .setProcessor(Processor<SKNode>()
+        .position(CGPoint(x: 32, y: 32)) // 座標をセットします
+        .alpha(0.5)                      // alpha 値をセットします
     )
-    .add(// 子ノードを追加
-        child: Builder<SKLabelNode>(text: "Rect")
-            .vertivalAlignment(.center)
-            .horizontalAlignment(.center)
-            .fontColor(.black)
-            .position(x: -32, y: -32)
-    )
+    .node()                              // ビルダーからノードを生成します.
 ```
 
-### NodeBuilder
+### Processor
 
-`Builder` の機能をアトリビュートで実装できます。
+すでに作成されたノードインスタンスを, 決められたフローに従って編集します.
 
-`Builder` functions can be implemented with attributes.
+```swift
+// 編集フローの作成
 
-``` Swift
-@NodeBuilder var node = SKNode()
-func anyMethod() {
-    // プロパティに $ をつけることで変数 node をビルダーパターンで編集できます.
-    self.$node
-        .add(child: SKSpriteNode(color: .white, size: CGSize(width: 32, height: 32)))
-        .add(child: SKLabelNode(text: "Rect"), build: { builder in
-            builder
-                .position(x: -32, y: -32)
-        })
-}
+let processor = Processor<SKNode>()
+    .position(CGPoint(x: 32, y: 32)) // 座標をセットします
+    .alpha(0.5)                      // alpha 値をセットします
 ```
-## List of SKNodes editable in Builder
 
+```swift
+// ノードをインスタンス化し, 編集します
+
+let node = SKNode()
+
+processor.process(node: node)
+
+print(node.position) // (32.0, 32.0)
+print(node.alpha)    // 0.5
+
+```
+
+## Builder で編集可能な SKNode 一覧
 - SKNode
 - SKSpriteNode
 - SKLabelNode
