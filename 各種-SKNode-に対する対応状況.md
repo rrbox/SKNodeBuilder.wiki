@@ -1,4 +1,4 @@
-# 各種 SKNode に対する対応状況 - v3.2.2
+# 各種 SKNode に対する対応状況 - v4.0.0
 
 Node Type|Availability
 |---|:---:|
