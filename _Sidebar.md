@@ -9,8 +9,8 @@
 </details>
 <details>
 
-<summary>text</summary>
+<summary>Supports</summary>
 
-- **[[link]]**
+- **[[各種 SKNode に対する対応状況]]**
 
 </details>
